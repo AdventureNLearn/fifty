@@ -43,4 +43,4 @@ TanStack Start + Vite. Auth and database are off. Progress (done-today, streak) 
 
 ## License
 
-MIT. Petition text belongs to the organizer. Cited statutes and bills are public records.
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0). MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights remain unaffected. Petition text, organizer-owned material, statutes, bills, public records, research, evidence, creative IP, branding, radio streams, contributor-owned material, upstream scaffolding, dependencies and third-party assets retain their existing rights and permissions and are excluded from relicensing. Existing evidence integrity, privacy and governance safeguards remain unchanged. Petition text belongs to the organizer. Cited statutes and bills are public records. See [historical MIT terms](LICENSE).
